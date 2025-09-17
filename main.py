@@ -9,5 +9,7 @@ def hello():
 def bye():
     by = input("bye bye")
     print(by)
+def hihi():
+    hel = print(hello)
 if __name__ == "__main__":
     main()
